@@ -122,15 +122,15 @@ Delete %s?	Удалить %s?
 Deleting…	Удаление…
 Download %s	Скачать: %s
 Download and prepare	Скачать и подготовить
-Download. %s suits this screen	Скачиваются. Для этого экрана подходит %s
-Download. Best for this screen: %s	Скачать. Рекомендуем: %s
-Downloading in the background	Скачиваются в фоне
+Download. %s suits this screen	Из интернета. Для этого экрана подходит %s
+Download. Best for this screen: %s	Из интернета. Рекомендуем: %s
+Downloading in the background	Фоновая загрузка
 Free %s	Свободно: %s
 If you stop, the maps already made are kept.	Если остановить, готовые карты сохранятся.
 Improve graphics?	Улучшить графику?
 Improved graphics files	Файлы улучшенной графики
 Improved movies are not available for download yet.	Улучшенные ролики пока нельзя скачать.
-Already installed	Уже установлены
+Already installed	Уже установлено
 Local maps	Локальные карты
 Manage files…	Управление файлами…
 Movies	Ролики
@@ -138,12 +138,12 @@ Movies %s	Ролики %s
 No connection	Нет соединения
 No connection. The downloaded part is kept.	Нет соединения. Скачанное сохранено.
 Not enough disk space.	Не хватает места на диске.
-Not installed	Не установлены
+Not installed	Не установлено
 Prepare %s	Подготовить: %s
 Prepare maps, add or delete movies.	Подготовка карт, загрузка и удаление роликов.
 Preparing improved graphics	Подготовка улучшенной графики
 Ready	Готово
-Refusing or changing the size deletes %s already received.	Отказ или другой размер удалит уже загруженное: %s.
+Refusing or changing the size deletes %s already received.	Отказ или другой размер удалит уже скачанное: %s.
 Suits this screen	Подходит для этого экрана
 The files could not be deleted.	Не удалось удалить файлы.
 The downloaded file is damaged.	Скачанный файл повреждён.
@@ -154,3 +154,22 @@ You can play now: movies keep downloading in the background, maps continue at th
 You can play now: movies keep downloading in the background.	Можно играть: ролики докачаются в фоне.
 about %d min left	осталось около %d мин
 Edge scroll speed	Скорость у края
+Character portraits	Портреты персонажей
+Item icons	Значки предметов
+Videos	Ролики
+Story slides	Сюжетные иллюстрации
+World map	Карта мира
+Detailed local maps	Подробные локальные карты
+World textures	Текстуры мира
+Visual enhancements	Улучшения графики
+Improved graphics	Улучшенная графика
+On	Включено
+Off	Отключено
+Use clearer portraits when installed.	Более чёткие портреты, если они установлены.
+Use clearer inventory icons when installed.	Более чёткие значки, если они установлены.
+Play improved videos when installed.	Улучшенные ролики, если они установлены.
+Use sharper pictures.	Более чёткие иллюстрации.
+Use a sharper map.	Более чёткая карта.
+Show extra detail on prepared local maps.	Больше деталей на готовых локальных картах.
+Use sharper world textures when the pack is installed.	Более чёткие текстуры мира, если пакет установлен.
+Turn off enhancements without losing your choices.	Отключает улучшения, но сохраняет ваш выбор.
