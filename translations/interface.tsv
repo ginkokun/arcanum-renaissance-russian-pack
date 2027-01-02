@@ -311,3 +311,23 @@ Turn on Improved graphics first.	Сначала включите улучшен�
 You can play during the download.	Во время загрузки можно играть.
 GitHub is limiting update checks. Try again later, or play now.	GitHub ограничил проверку обновлений. Попробуйте позже или играйте сейчас.
 GitHub update check unavailable. Try again later, or play now.	Проверка обновлений через GitHub недоступна. Попробуйте позже или играйте сейчас.
+No quick save yet. Make one first.	Быстрых сохранений пока нет. Сначала сделайте быстрое сохранение.
+Quick save	Быстрое сохранение
+Checkpoint	Контрольная точка
+Manual saves	Ручные
+Quick saves	Быстрые
+Autosaves	Автоматические
+By location	По локациям
+Saves	Сохранения
+Quick saves kept	Число быстрых сохранений
+When you reach this limit, the next quick save replaces the oldest.	При достижении лимита новое быстрое сохранение заменит самое старое.
+Every %d min	Каждые %d мин
+Periodic save	Периодическое сохранение
+Counts time played. Waits until combat and dialogue are over.	Учитывается время игры. Сохранение откладывается до конца боя или диалога.
+Periodic saves kept	Число периодических сохранений
+Lets you go back about %d minutes.	Можно вернуться примерно на %d мин назад.
+Location saves	Сохранения по локациям
+Keeps your first and latest arrival in each place.	Сохраняет первое и последнее посещение каждой локации.
+%s · %s saves · %s MB total · %s MB largest	%s · Сохранений: %s · Всего %s МБ · Самое большое %s МБ
+first arrival	первое посещение
+latest arrival	последнее посещение
